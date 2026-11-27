@@ -1,0 +1,14 @@
+# Self-hosting VPS / local — docker compose up -d
+# La base persiste dans ./data sur l'hôte.
+services:
+  vad:
+    build: .
+    container_name: plateforme-vad
+    restart: unless-stopped
+    ports:
+      - "8000:8000"          # exposer derrière Caddy/Nginx en production
+    environment:
+      - PORT=8000
+      - VAD_SEED=full        # full = démo 50 membres · staff = lancement réel · off = base vierge
+    volumes:
+      - ./data:/app/data

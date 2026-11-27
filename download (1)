@@ -1,0 +1,17 @@
+# Base de données locale (ne jamais versionner les données financières)
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Python
+__pycache__/
+*.pyc
+
+# Environnement
+.env
+.venv/
+
+# Exports locaux
+*.tar.gz
+*.zip

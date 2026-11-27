@@ -1,0 +1,11 @@
+# Ne pas embarquer dans l'image
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+*.pyc
+tests/
+.git/
+.venv/
+*.md
