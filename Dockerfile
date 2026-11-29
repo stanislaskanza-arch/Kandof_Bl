@@ -20,9 +20,8 @@ ENV PYTHONUNBUFFERED=1 \
     PORT=8000 \
     VAD_DB=/app/data/vad.sqlite
 
-# La base (et donc tout l'historique financier) vit dans ce volume :
-# à monter pour que les données survivent aux redéploiements.
-VOLUME ["/app/data"]
+# La base (et donc tout l'historique financier) vit dans /app/data.
+# Sur Railway, y monter un Volume (Railway refuse l'instruction Docker VOLUME).
 
 EXPOSE 8000
 
